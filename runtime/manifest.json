@@ -1,0 +1,39 @@
+{
+ "version": "632b8a3f17b4",
+ "total": 18407494,
+ "files": {
+  "app.zip": 285755,
+  "docx.mjs": 339961,
+  "pyodide/annotated_doc-0.0.4-py3-none-any.whl": 5301,
+  "pyodide/annotated_types-0.7.0-py3-none-any.whl": 11963,
+  "pyodide/anyio-4.13.0-py3-none-any.whl": 114353,
+  "pyodide/et_xmlfile-2.0.0-py3-none-any.whl": 18059,
+  "pyodide/fastapi-0.136.1-py3-none-any.whl": 117676,
+  "pyodide/idna-3.11-py3-none-any.whl": 71008,
+  "pyodide/openpyxl-3.1.5-py2.py3-none-any.whl": 250910,
+  "pyodide/pydantic-2.12.5-py3-none-any.whl": 463578,
+  "pyodide/pydantic_core-2.41.5-cp314-cp314-pyemscripten_2026_0_wasm32.whl": 1310164,
+  "pyodide/pyodide-lock.json": 5169,
+  "pyodide/pyodide.asm.mjs": 1250259,
+  "pyodide/pyodide.asm.wasm": 9597892,
+  "pyodide/pyodide.mjs": 17722,
+  "pyodide/python_multipart-0.0.34-py3-none-any.whl": 32585,
+  "pyodide/python_stdlib.zip": 2545550,
+  "pyodide/pyyaml-6.0.3-cp314-cp314-pyemscripten_2026_0_wasm32.whl": 112901,
+  "pyodide/sniffio-1.3.1-py3-none-any.whl": 9560,
+  "pyodide/sqlalchemy-2.0.48-cp314-cp314-pyemscripten_2026_0_wasm32.whl": 1984223,
+  "pyodide/starlette-1.0.0-py3-none-any.whl": 72651,
+  "pyodide/typing_extensions-4.15.0-py3-none-any.whl": 44613,
+  "pyodide/typing_inspection-0.4.2-py3-none-any.whl": 14610
+ },
+ "packages": [
+  "pydantic",
+  "sqlalchemy",
+  "pyyaml",
+  "fastapi",
+  "python-multipart"
+ ],
+ "uploadPackages": [
+  "openpyxl"
+ ]
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arielnevo.github.io/policy-studio-app/sitemap.xml
