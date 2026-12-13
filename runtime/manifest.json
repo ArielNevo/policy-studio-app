@@ -1,8 +1,8 @@
 {
- "version": "632b8a3f17b4",
- "total": 18407494,
+ "version": "43c41d907622",
+ "total": 18658206,
  "files": {
-  "app.zip": 285755,
+  "app.zip": 536467,
   "docx.mjs": 339961,
   "pyodide/annotated_doc-0.0.4-py3-none-any.whl": 5301,
   "pyodide/annotated_types-0.7.0-py3-none-any.whl": 11963,
